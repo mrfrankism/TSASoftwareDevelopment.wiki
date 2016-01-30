@@ -1,3 +1,8 @@
-Welcome to the TSASoftwareDevelopment wiki!
-
-Everything you need to know on how to make our software run flawlessly!! :D
+TSA Software Development 
+1. When program opens you will be greeted by a Login Page. Here you can type in your IP address, first name and last name. Your name is how you will be greeted as on the main page. Once you have completed entering the information asked, click the login button at the bottom of the screen. (Note: If you have already logged in and try to reopen the program, you will skip the login page and be directed straight to the main page.)
+2. Once directed to the main page, a greeting will appear at the top of the page. The date is displayed on the right hand corner of the screen. 
+3. Below the greeting will be a pie graph. The graph is titled by subject and the variables in the graph are the courses offered in the specified subject area. Labels as well as a key at the bottom of the graph give information on which course is being displayed. The number in the parentheses in the label displays the amount of students currently enrolled in the course. To view graphs of the subject areas, click through the table at the top of the graph. Each one is named be subject area. 
+4. In the right center of the screen are stop and buttons under the "server" text box. The start button begins the server and allows students to use the website and send class requests.The stop button stops the server and prohibits students from on the website from sending class requests. 
+5. When clicking the refresh button, the main page will refresh and any changes in the student data will be updated in the subject graphs as well as the date if needed.
+6. The edit students button will redirect you to the page where you can access all of the student data and tables.
+7.
